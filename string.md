@@ -1,0 +1,1 @@
+Text is stored in strings of Unicode characters. Write strings by surrounding them with quotes. If you need to include a quotation mark in the string, write it twice. ([documentation](https://documentation.greyscript.org/#STRING))
