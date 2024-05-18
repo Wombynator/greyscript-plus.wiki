@@ -1,1 +1,1 @@
-Welcome to the greyscript-plus wiki!
+Welcome to the greyscript-plus wiki! :)
