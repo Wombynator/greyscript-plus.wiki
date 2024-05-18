@@ -23,7 +23,7 @@
 </details>
 
 <details>
-<summary>Section 3</summary>
+<summary>[String](https://github.com/Wombynator/greyscript-plus/wiki/String)</summary>
 
 - [Introduction](Section-3/Introduction)
 - [Tutorials](Section-3/Tutorials)
