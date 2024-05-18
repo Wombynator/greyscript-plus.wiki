@@ -1,0 +1,1 @@
+All numbers are stored in full-precision format. Numbers also represent `true = 1` and `false = 0`. ([documentation](https://documentation.greyscript.org/#NUMBER))
