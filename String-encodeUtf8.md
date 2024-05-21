@@ -34,7 +34,7 @@ prints `0xE20x820xAC`
 *For a character within U+10000 to U+10FFFF:*
 
 > [!WARNING]
-> Throws Runtime error in script
+> **Throws Runtime error in script since these characters are not supported**
 
 ```lua
 print "😀".encodeUtf8
