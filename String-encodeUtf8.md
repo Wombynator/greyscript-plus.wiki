@@ -33,7 +33,12 @@ prints `0xE20x820xAC`
 ---
 *For a character within U+10000 to U+10FFFF:*
 
-!!! Throws Runtime error in script !!!
+> [!WARNING]
+> !!! Throws Runtime error in script !!!
+
+> [!WARNING]  
+> Critical content demanding immediate user attention due to potential risks.
+
 ```lua
 print "😀".encodeUtf8
 ```
