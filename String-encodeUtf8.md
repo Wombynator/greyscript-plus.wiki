@@ -33,7 +33,7 @@ prints `0xE20x820xAC`
 ---
 *For a character within U+10000 to U+10FFFF:*
 
-> [!WARNING]
+> [!CAUTION]
 > **Throws Runtime error in script since these characters are not supported**
 
 ```lua
